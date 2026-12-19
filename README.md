@@ -1,6 +1,6 @@
 # Awesome-Embedded-Expense-Management
 
-# Top Embedded Expense Management Ecosystem
+## Top Embedded Expense Management Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Receipt Capture, Policy Enforcement & Self-Hosted Expense Platforms*  
