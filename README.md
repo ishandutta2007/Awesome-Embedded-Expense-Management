@@ -1,26 +1,38 @@
-# Awesome-Embedded-Expense-Management
+![Awesome Embedded Expense Management](assets/banner.svg)
 
-## Top Embedded Expense Management Ecosystem
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on Receipt Capture, Policy Enforcement & Self-Hosted Expense Platforms*  
-**Last updated: March 2026**
+# 💳 Awesome Embedded Expense Management
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Embedded Expense Management**. These tools help organizations capture receipts, enforce spending policies, and reimburse employees—covering everything from commercial platforms with free tiers and card-linked discounts to open-source applications that put expense tracking and reporting on your own infrastructure.
+> **Curated List of Top Embedded Expense Management SaaS Platforms & Open-Source Self-Hosted Expense Trackers (2026)**  
+> *Focused on Automated Receipt OCR, Corporate Card Policy Enforcement, Reimbursements & Self-Hosted Financial Tooling*
 
-**Examples** include Ramp, Brex, Expensify, Zoho Expense, Rydoo, ezBookkeeping, and Firefly III (the category leaders).
+This repository tracks the leading **embedded expense management SaaS platforms** and **open-source expense tracking projects**. Whether you are a finance team automating corporate spend, a startup comparing free-tier card programs, or a privacy-conscious developer seeking a self-hosted alternative to Expensify, Ramp, or Brex, this guide helps you evaluate pricing, free-tier limits, and open-source capabilities.
 
-**Open-source emphasis**: This section highlights every major active project for self-hosted expense tracking, open-source receipt management, and community-driven financial tooling—ideal for freelancers, small businesses, and privacy-conscious teams seeking to avoid per-user SaaS fees and maintain full control over their financial data. The open-source landscape is genuinely functional: **ezBookkeeping** provides a feature-complete self-hosted finance manager with AI receipt OCR and MCP integration , while **Firefly III** offers a mature double-entry personal finance manager with a large community .
+---
 
-Contributions welcome! Open an PR to add/update entries. Keep descriptions factual and link to official sites.
+## 📑 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [💼 SaaS/Hosted Platforms](#-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saas-products)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+---
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
+
+The global expense management software market is estimated at **$8.48 billion to $9.09 billion in 2026** (up from ~$7.7B–$8.3B in 2025), growing at an **8.3%–10.3% CAGR** driven by AI-powered receipt auditing, mandatory e-invoicing, and embedded corporate card workflows. While the **enterprise tier is moderately concentrated** among legacy suites (SAP Concur, Coupa, Oracle, Workday), the **SMB and mid-market segment is highly fragmented**, with agile fintech disruptors (Ramp, Brex, Expensify) and regional SaaS providers competing aggressively on interchange-funded free tiers.
+
+---
+
+## 💼 SaaS/Hosted Platforms
 
 | Platform | Valuation / Revenue | Pricing | Free Tier / Trial Limits | Best For |
 | :--- | :--- | :--- | :--- | :--- |
@@ -31,50 +43,65 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 | **[Expensify](https://www.expensify.com/)** | **~$110M–$130M market cap** ($142.1M FY25 revenue) | **Collect: $5/member/mo**; Control: $9/member/mo (card-discounted) or $18/member/mo | **Free forever** individual Submit plan (up to **25 SmartScans/mo**); **30-day free trial** on business plans | Teams wanting simple, predictable reimbursement without corporate cards |
 | **[Rydoo](https://www.rydoo.com/)** | **~€17.4M est. annual revenue** (€10M–€50M range, PE-backed) | **Essentials: €8/user/mo** (annual, min 5 users); Pro: €10/user/mo | **14-day free trial** on self-serve Essentials/Pro tiers (no permanent free tier) | European companies wanting transparent per-user pricing & fair billing |
 
-## Open-Source GitHub Projects
+---
 
-- **[ezBookkeeping](https://github.com/mayswind/ezbookkeeping)**  
-  **The most feature-complete open-source self-hosted expense management platform.** **Lightweight and self-hosted**—runs on Raspberry Pi, NAS, or any server with Docker one-click deployment (x86 and ARM) . **Data privacy**: fully self-hosted, all financial data stored locally, with **2FA, app lock, and brute-force protection** . **AI-powered smart bookkeeping**: built-in **receipt image OCR recognition** and **MCP (Model Context Protocol) support** for integration with external LLMs . **Professional-grade accounting**: two-level account and category hierarchy, **recurring auto-transactions**, transaction image attachments, and **geolocation recording** . **Rich visualization and data analysis** with charts. **Global support**: multi-language, multi-currency, multi-timezone, dark mode, and **automatic exchange rate fetching** . **Data interoperability**: import/export **CSV, OFX, Beancount, and 10+ standard financial formats**, plus **Alipay and WeChat** bill import. **Flexible backend**: Go + Vue, compatible with **SQLite, MySQL, and PostgreSQL** . **PWA support** for native-like mobile experience . **Best for individuals and small teams** wanting a feature-rich, self-hosted expense tracker with AI capabilities and multi-currency support .
+## 🛠️ Open-Source GitHub Projects
 
-- **[Firefly III](https://github.com/firefly-iii/firefly-iii)**  
-  **The most mature open-source personal finance manager with double-entry bookkeeping.** **AGPL-3.0 licensed**, **24,000+ GitHub stars and 27 million Docker pulls** . **Double-entry bookkeeping** with rigorous transaction management and rich reporting . **Budget feature** for tracking spending against planned amounts . **Self-hosted**—all data stays on your infrastructure . **Strictly single-user**—not designed for multi-user corporate expense management . **AGPL network clause** requires publishing modifications if offered as a service . **Best for individuals** wanting rigorous personal finance management—not a multi-user corporate expense tool .
+Sorted by GitHub stars (descending). Click any star badge to view its stargazers.
 
-- **[12Bucks](https://pypi.org/project/12bucks/)**  
-  **Django-based finance and accounting app for freelancers and small businesses.** **MIT licensed** . **Income and expense tracking** by category and subcategory . **Client management** with invoice generation and email delivery . **Mileage tracking** with deductible/reimbursable tagging . **Receipt uploads** with image preview . **Year-over-year keyword-based financial summary** . **Financial statements and category summaries** . **PDF export** of invoices and reports via WeasyPrint . **Mobile-friendly Bootstrap 5 UI** . **Best for freelancers and small business owners** wanting a simple, self-hosted expense and invoicing app .
+- **[Maybe](https://github.com/maybe-finance/maybe)** [![GitHub stars](https://img.shields.io/github/stars/maybe-finance/maybe?style=social&color=white)](https://github.com/maybe-finance/maybe/stargazers)  
+  **Modern open-source personal finance and wealth management OS.** Built with Ruby on Rails and PostgreSQL, offering multi-currency expense tracking, net-worth monitoring, and self-hosted Docker deployment.
 
-- **[Actual Budget](https://github.com/actualbudget/actual)**  
-  **Local-first envelope budgeting app with a strong privacy posture.** **MIT licensed** . **Envelope budgeting**—allocate available money to categories and adjust as spending unfolds . **Desktop app** runs on Windows, macOS, and Linux without a server . **Imports** from CSV, QIF, OFX, QFX, and CAMT files . **SimpleFIN, GoCardless, and Pluggy.ai** for linked bank imports (availability depends on country/bank) . **Rules** based on repeated edits can reduce repetitive categorization . **Trade-off**: browser/mobile access and multi-device sync require a server; browser-only local use is not recommended for long-term use due to data-loss risk . **Best for individuals and households** wanting envelope budgeting with local-first data control—not a corporate expense platform .
+- **[Actual Budget](https://github.com/actualbudget/actual)** [![GitHub stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
+  **Local-first envelope budgeting app with a strong privacy posture.** MIT licensed. Supports CSV, QIF, OFX, QFX, and CAMT imports, bank sync via SimpleFIN/GoCardless/Pluggy.ai, and desktop/server deployment.
 
-- **[ExpenseOwl](https://github.com/Tanq16/ExpenseOwl)**  
-  **Minimalist, self-hostable personal finance tracker.** **Designed for homelab deployment** with a clean UI and **offline operation** . **Multi-architecture Docker images** with persistent storage mount . **Best for homelab users** wanting a simple, beautiful expense tracker with minimal setup .
+- **[Firefly III](https://github.com/firefly-iii/firefly-iii)** [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
+  **Mature open-source personal finance manager with double-entry bookkeeping.** AGPL-3.0 licensed, 27M+ Docker pulls, rich budgeting, recurring transactions, and strict single-user self-hosting.
 
-- **[Cashbook](https://github.com/)*  
-  **Open-source bookkeeping for individuals and small businesses.** **Multi-account support**—differentiates it from ExpenseOwl . **Docker deployable** . **Best for small businesses** needing multiple accounts in a self-hosted expense tracker .
+- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
+  **Open-source invoicing, expense tracking, and time-billing suite.** Supports vendor management, billable expenses, receipt attachments, and multi-currency client portals.
 
-### Additional Strong Open-Source Options
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+  **Open-source accounting software for freelancers and SMBs.** GPL-3.0 licensed, featuring expense tracking, invoicing, billing automation, and multi-currency/multi-language support.
 
-- **Akaunting** (GPL-3.0) — **Open-source accounting software for individuals and small businesses** wanting a free, self-hosted alternative to QuickBooks or Xero. **Invoicing, billing automation, expense tracking**, and multi-currency/multi-language support . **Free version available**; paid plans from $9/month . **Best for SMBs** wanting a complete accounting foundation with expense tracking—not a dedicated expense management tool, but a broader platform .
+- **[ezBookkeeping](https://github.com/mayswind/ezbookkeeping)** [![GitHub stars](https://img.shields.io/github/stars/mayswind/ezbookkeeping?style=social&color=white)](https://github.com/mayswind/ezbookkeeping/stargazers)  
+  **Lightweight, self-hosted expense management platform with AI receipt OCR.** Built with Go + Vue, supports Docker (x86/ARM), 2FA, MCP integration for LLMs, and CSV/OFX/Beancount/Alipay/WeChat imports.
 
-- **Spliit** (MIT) — **Open-source group-expense splitting app** with groups, expenses, balances, reimbursements, uneven splits, categories, and image attachments. **Docker Compose** with PostgreSQL . **Best for shared expenses** (roommates, travel groups)—not corporate expense management .
+- **[Spliit](https://github.com/spliit-app/spliit)** [![GitHub stars](https://img.shields.io/github/stars/spliit-app/spliit?style=social&color=white)](https://github.com/spliit-app/spliit/stargazers)  
+  **Open-source group-expense splitting app.** MIT licensed, built with Next.js and PostgreSQL via Docker Compose—ideal for shared travel, roommate, and team trip reimbursements.
 
-**Frameworks for building custom systems**: Choose **ezBookkeeping** for a feature-complete self-hosted expense tracker with AI OCR and multi-currency support, **Firefly III** for rigorous double-entry personal finance, and **12Bucks** for freelancer-focused expense and invoicing. For group expense splitting, **Spliit** provides a purpose-built app.
-
-## How to Contribute
-
-1. Fork the repo.
-2. Add/edit entries in `README.md` (follow existing format).
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-4. Submit PR with a short explanation.
-
-Star the repo if you find it useful!
-
-## Disclaimer
-
-- This is a **community-curated** list — not exhaustive and not an endorsement.
-- Expense management platforms handle sensitive financial data and employee PII; enforce encryption at rest and in transit, least-privilege access, and compliance with applicable tax and data protection regulations.
-- **Pricing models in this category have hidden traps.** **Ramp and Brex are free because they are card issuers**—the software is bundled into a card program decision, and adopting them means issuing new cards to every employee . **Expensify's $9 Control rate depends on card usage**—keeping your own cards puts it at $18 . **Zoho Expense's free tier caps at 3 users**; paid plans have a **minimum of 5 users** . **Spendesk and Rydoo Business/Enterprise are quote-only** . **Open-source options are genuinely functional for individuals and small teams**: ezBookkeeping is the most feature-complete with AI OCR and multi-currency , while Firefly III is a mature personal finance manager—but neither is a multi-user corporate expense platform . **Validate whether you need a managed corporate platform (Ramp, Brex, Expensify) or a self-hosted personal/small-team tracker (ezBookkeeping, Firefly III)** before committing.
+- **[ExpenseOwl](https://github.com/Tanq16/ExpenseOwl)** [![GitHub stars](https://img.shields.io/github/stars/Tanq16/ExpenseOwl?style=social&color=white)](https://github.com/Tanq16/ExpenseOwl/stargazers)  
+  **Minimalist, self-hostable personal finance tracker.** Designed for homelab deployment with a clean UI, offline operation, and multi-architecture Docker images.
 
 ---
 
-**Made for freelancers, small business owners, finance teams, and organizations managing expense workflows.**  
-Let's make embedded expense management more open, auditable, and cost-predictable.
+## 🤝 How to Contribute
+
+1. Fork the repository.
+2. Add or update entries in `README.md` (follow the existing table/list format).
+3. Include the project name, official link, concise description, and pricing/license details.
+4. Submit a Pull Request with a brief explanation.
+
+---
+
+## ⚠️ Disclaimer
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+- Expense management platforms handle sensitive financial data and employee PII; enforce encryption at rest and in transit, least-privilege access, and compliance with applicable tax and data protection regulations.
+- **Pricing models in this category have hidden traps:** Ramp and Brex are free because they are card issuers; Expensify's $9 Control rate depends on card usage ($18 without); Zoho Expense's free tier caps at 3 users; Spendesk is quote-only.
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Embedded-Expense-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Embedded-Expense-Management&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Embedded Expense Management**! If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing new tools or pricing updates
+- 📢 **Sharing** it with finance teams, founders, and open-source builders
+- ☕ **Buying me a coffee** via the [GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2077)
