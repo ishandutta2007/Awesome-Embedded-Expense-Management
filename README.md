@@ -22,23 +22,14 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 
 ## SaaS/Hosted Platforms
 
-- **[Ramp](https://ramp.com/)**  
-  **The most aggressive free tier in corporate spend management.** **Free: $0/user/month** with unlimited cards, expense policy enforcement, and auto-receipt collection . **Plus: $15/user/month** adds AI-driven expense reviews and multi-entity support . **Eligibility**: U.S.-registered business with at least **$25,000 in a linked U.S. business bank account** . Best for finance teams wanting automated expense controls without per-seat software fees.
-
-- **[Brex](https://www.brex.com/)**  
-  **AI-powered spend platform with a free Essentials tier.** **Essentials: $0/user/month** with global card acceptance and AI-powered custom rules . **Premium: $12/user/month** adds multiple expense policies, dynamic approval chains, and AI compliance audit detection . **Eligibility**: U.S. EIN and incorporation . **Capital One completed its acquisition of Brex on April 7, 2026**, so roadmap risk is part of the decision . Best for global teams wanting high limits and startup-friendly underwriting.
-
-- **[Expensify](https://www.expensify.com/)**  
-  **Employee reimbursements and receipt scanning with a flat per-member price.** **Collect: $5 per member per month** with no annual commitment . **Control: $9 per member per month** (fully card-discounted rate against an $18 list price) for new workspaces . **The $9 rate depends on card usage**—keeping your own cards puts Control at $18 . Best for teams wanting simple, predictable expense reimbursement without corporate cards.
-
-- **[Zoho Expense](https://www.zoho.com/expense/)**  
-  **Full expense management within the Zoho ecosystem with a free tier.** **Free: ₹0** for up to **3 users** with expense reports and personal card tracking . **Standard: ₹79/user/month** (annual) adds AI-powered OCR in 38+ languages, corporate card management, multiple expense policies, and custom roles . **Premium: ₹149/user/month** adds travel booking, live budget tracking, and multi-entity management . **Minimum 5 users** on paid plans; 14-day free trial . Best for SMBs already using Zoho Books or other Zoho apps.
-
-- **[Rydoo](https://www.rydoo.com/)**  
-  **Expense management with transparent published pricing and a "fair billing" policy.** **Essentials: €8/user/month** (annual) with mobile receipt scanner, unlimited expenses, and basic integrations . **Pro: €10/user/month** adds per diems, accounting integrations (QuickBooks, Xero), and automated card reconciliation . **Business: custom** starting at 30 active users; **Enterprise: custom** starting at 50 users with SAML SSO and AI insights . **Fair billing**: only pay for active users on Business and Enterprise plans . Best for European companies wanting transparent per-user pricing.
-
-- **[Spendesk](https://www.spendesk.com/)**  
-  **Procurement and expense management for mid-sized European teams.** **No public pricing**—quote-based . **Vendr data**: average annual contracts around **$7,600**, enterprise deployments reaching **$24,000+** . **Receipt enforcement**: blocks an employee's card if they repeatedly fail to submit receipts on time . **Per-team budget controls** with real-time visibility. Best for mid-market companies needing structured procurement and expense workflows.
+| Platform | Valuation / Revenue | Pricing | Free Tier / Trial Limits | Best For |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Ramp](https://ramp.com/)** | **$78B valuation** (~$2B+ ARR, Dec 2026) | **Free: $0/user/mo**; Plus: $15/user/mo | **Free forever** — unlimited cards, policy enforcement, auto-receipts (requires U.S. business with $25,000+ in linked bank account) | Finance teams wanting automated expense controls without per-seat fees |
+| **[Zoho Expense](https://www.zoho.com/expense/)** | **~$12B+ est. valuation** (Zoho Corp: ~$1.5B / ₹12,313 Cr FY25 revenue) | **Free: ₹0**; Standard: ₹79/user/mo (annual); Premium: ₹149/user/mo (min 5 users on paid) | **Free forever** for up to **3 users** (expense reports & personal card tracking); **14-day free trial** on paid plans | SMBs already using Zoho Books or other Zoho apps |
+| **[Brex](https://www.brex.com/)** | **$5.15B** (acquired by Capital One, Apr 2026) | **Essentials: $0/user/mo**; Premium: $12/user/mo | **Free forever** — global card acceptance & AI custom rules (requires U.S. EIN & incorporation) | Global teams wanting high limits and startup-friendly underwriting |
+| **[Spendesk](https://www.spendesk.com/)** | **$1.1B–$1.5B valuation** ($50M–$100M+ ARR) | **~$7,600/yr avg. contract** (Vendr data; fixed monthly platform fee + variable usage fees) | **No free tier or free trial** — personalized product demo only | Mid-market European companies needing structured procurement & expense workflows |
+| **[Expensify](https://www.expensify.com/)** | **~$110M–$130M market cap** ($142.1M FY25 revenue) | **Collect: $5/member/mo**; Control: $9/member/mo (card-discounted) or $18/member/mo | **Free forever** individual Submit plan (up to **25 SmartScans/mo**); **30-day free trial** on business plans | Teams wanting simple, predictable reimbursement without corporate cards |
+| **[Rydoo](https://www.rydoo.com/)** | **~€17.4M est. annual revenue** (€10M–€50M range, PE-backed) | **Essentials: €8/user/mo** (annual, min 5 users); Pro: €10/user/mo | **14-day free trial** on self-serve Essentials/Pro tiers (no permanent free tier) | European companies wanting transparent per-user pricing & fair billing |
 
 ## Open-Source GitHub Projects
 
