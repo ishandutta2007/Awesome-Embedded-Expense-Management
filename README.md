@@ -47,30 +47,30 @@ The global expense management software market is estimated at **$8.48 billion to
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending). Click any star badge to view its stargazers.
+Sorted by GitHub_Stars (descending). Click any Stars_Badge to view its stargazers.
 
-- **[Maybe](https://github.com/maybe-finance/maybe)** [![GitHub stars](https://img.shields.io/github/stars/maybe-finance/maybe?style=social&color=white)](https://github.com/maybe-finance/maybe/stargazers)  
+- **[Maybe](https://github.com/maybe-finance/maybe)** [![GitHub_Stars](https://img.shields.io/github/stars/maybe-finance/maybe?style=social&color=white)](https://github.com/maybe-finance/maybe/stargazers)  
   **Modern open-source personal finance and wealth management OS.** Built with Ruby on Rails and PostgreSQL, offering multi-currency expense tracking, net-worth monitoring, and self-hosted Docker deployment.
 
-- **[Actual Budget](https://github.com/actualbudget/actual)** [![GitHub stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
+- **[Actual Budget](https://github.com/actualbudget/actual)** [![GitHub_Stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers)  
   **Local-first envelope budgeting app with a strong privacy posture.** MIT licensed. Supports CSV, QIF, OFX, QFX, and CAMT imports, bank sync via SimpleFIN/GoCardless/Pluggy.ai, and desktop/server deployment.
 
-- **[Firefly III](https://github.com/firefly-iii/firefly-iii)** [![GitHub stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
+- **[Firefly III](https://github.com/firefly-iii/firefly-iii)** [![GitHub_Stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers)  
   **Mature open-source personal finance manager with double-entry bookkeeping.** AGPL-3.0 licensed, 27M+ Docker pulls, rich budgeting, recurring transactions, and strict single-user self-hosting.
 
-- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
+- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub_Stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
   **Open-source invoicing, expense tracking, and time-billing suite.** Supports vendor management, billable expenses, receipt attachments, and multi-currency client portals.
 
-- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   **Open-source accounting software for freelancers and SMBs.** GPL-3.0 licensed, featuring expense tracking, invoicing, billing automation, and multi-currency/multi-language support.
 
-- **[ezBookkeeping](https://github.com/mayswind/ezbookkeeping)** [![GitHub stars](https://img.shields.io/github/stars/mayswind/ezbookkeeping?style=social&color=white)](https://github.com/mayswind/ezbookkeeping/stargazers)  
+- **[ezBookkeeping](https://github.com/mayswind/ezbookkeeping)** [![GitHub_Stars](https://img.shields.io/github/stars/mayswind/ezbookkeeping?style=social&color=white)](https://github.com/mayswind/ezbookkeeping/stargazers)  
   **Lightweight, self-hosted expense management platform with AI receipt OCR.** Built with Go + Vue, supports Docker (x86/ARM), 2FA, MCP integration for LLMs, and CSV/OFX/Beancount/Alipay/WeChat imports.
 
-- **[Spliit](https://github.com/spliit-app/spliit)** [![GitHub stars](https://img.shields.io/github/stars/spliit-app/spliit?style=social&color=white)](https://github.com/spliit-app/spliit/stargazers)  
+- **[Spliit](https://github.com/spliit-app/spliit)** [![GitHub_Stars](https://img.shields.io/github/stars/spliit-app/spliit?style=social&color=white)](https://github.com/spliit-app/spliit/stargazers)  
   **Open-source group-expense splitting app.** MIT licensed, built with Next.js and PostgreSQL via Docker Compose—ideal for shared travel, roommate, and team trip reimbursements.
 
-- **[ExpenseOwl](https://github.com/Tanq16/ExpenseOwl)** [![GitHub stars](https://img.shields.io/github/stars/Tanq16/ExpenseOwl?style=social&color=white)](https://github.com/Tanq16/ExpenseOwl/stargazers)  
+- **[ExpenseOwl](https://github.com/Tanq16/ExpenseOwl)** [![GitHub_Stars](https://img.shields.io/github/stars/Tanq16/ExpenseOwl?style=social&color=white)](https://github.com/Tanq16/ExpenseOwl/stargazers)  
   **Minimalist, self-hostable personal finance tracker.** Designed for homelab deployment with a clean UI, offline operation, and multi-architecture Docker images.
 
 ---
